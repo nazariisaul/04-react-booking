@@ -1,4 +1,4 @@
-import styles from "./BookingForm.module.css";
+import styles from './BookingForm.module.css';
 
 export function BookingForm() {
   return (
